@@ -17,6 +17,8 @@ Read these when needed:
 
 Skills for external tools: [vita-perf](docs/vita-perf/SKILL.md) (CPU profiling with libperf), [vita-gpuprof](docs/vita-gpuprof/SKILL.md) (GPU profiling), [vita-coredump](docs/vita-coredump/SKILL.md) (app crash dumps), [vita-gpucrash](docs/vita-gpucrash/SKILL.md) (GPUCRASH dumps), [vita-err](docs/vita-err/SKILL.md) (error codes).
 
+Skill for the console itself: [vita-unlock](docs/vita-unlock/SKILL.md) (swipes a locked lock screen, and only when the lock screen is what is shown).
+
 ## Rules
 
 - **Uncertain is not failed.** A timeout, reset or disconnect may hide a completed effect. The client handles this itself: it reconnects, renews the session when the Vita no longer holds it, and replays a request whose reply was lost under its original ID, which the Vita answers from its replay cache without running it again. Keep credentials, `state.json`, transfer state, operation/request/run IDs and reviewed plans. Never mint a new ID to retry an uncertain effect, and never delete state to clear an error.
